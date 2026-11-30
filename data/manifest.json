@@ -1,5 +1,5 @@
 {
- "date": "2026-11-23T14:49:56.517Z",
+ "date": "2026-11-30T15:38:46.357Z",
  "bbox": {
   "s": 41.3265,
   "w": 2.013,
@@ -9,24 +9,24 @@
  "source": "© OpenStreetMap contributors (ODbL), vía Geofabrik",
  "parts": {
   "roads": {
-   "elements": 4249,
-   "bytes": 2002150
+   "elements": 4251,
+   "bytes": 2002838
   },
   "buildings": {
-   "elements": 23750,
-   "bytes": 12430904
+   "elements": 23726,
+   "bytes": 12421597
   },
   "nature": {
    "elements": 1715,
    "bytes": 853871
   },
   "places": {
-   "elements": 4078,
-   "bytes": 874551
+   "elements": 4079,
+   "bytes": 874807
   },
   "bus": {
    "elements": 87,
-   "bytes": 1113757
+   "bytes": 1113693
   }
  }
 }
